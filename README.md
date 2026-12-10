@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=170&section=header&text=MD%20Ibrahim&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer&descAlignY=58&descSize=18" alt="MD Ibrahim banner" />
+  <img src="assets/wave-header.svg" width="100%" alt="MD Ibrahim — Web Developer" />
 
   <a href="https://github.com/Ibrahimdalxa">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I%27m+MD+Ibrahim;Web+Developer;JavaScript+%E2%80%A2+HTML+%E2%80%A2+CSS;Building+practical+web+tools" alt="Typing animation" />
@@ -76,7 +76,7 @@ I'm a web developer who enjoys building small, practical tools and web projects.
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=110&section=footer" alt="" />
+  <img src="assets/wave-footer.svg" width="100%" alt="" />
 
   ⭐️ From [Ibrahimdalxa](https://github.com/Ibrahimdalxa)
 

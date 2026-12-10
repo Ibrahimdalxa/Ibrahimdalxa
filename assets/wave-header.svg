@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="320" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="MD Ibrahim — Web Developer, animated ocean wave banner">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="42%" stop-color="#0c2a44"/>
+      <stop offset="72%" stop-color="#155e75"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="waveBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="waveMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#bae6fd" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="-8" stdDeviation="12" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+    <filter id="textShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+    <path id="waveA" d="M0,200 C180,168 360,168 540,200 C720,232 900,232 1080,200 C1260,168 1350,184 1440,200 L1440,320 L0,320 Z"/>
+    <path id="waveB" d="M0,228 C200,196 380,196 580,228 C780,260 960,260 1160,228 C1300,204 1370,214 1440,228 L1440,320 L0,320 Z"/>
+    <path id="waveC" d="M0,256 C220,228 420,228 640,256 C860,284 1040,284 1240,256 C1340,242 1390,248 1440,256 L1440,320 L0,320 Z"/>
+  </defs>
+
+  <rect width="1440" height="320" fill="url(#ocean)"/>
+  <ellipse cx="720" cy="-40" rx="720" ry="220" fill="url(#glow)"/>
+
+  <!-- Rising bubbles, slow and subtle -->
+  <g fill="#e0f2fe">
+    <circle cx="220" cy="280" r="5" opacity="0">
+      <animate attributeName="cy" values="280;70" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.55;0" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="290" r="3.5" opacity="0">
+      <animate attributeName="cy" values="290;90" dur="17s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.5;0" dur="17s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="285" r="6" opacity="0">
+      <animate attributeName="cy" values="285;60" dur="15s" begin="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.45;0" dur="15s" begin="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1240" cy="290" r="4" opacity="0">
+      <animate attributeName="cy" values="290;100" dur="19s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.5;0" dur="19s" begin="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Back wave: slowest, most transparent, deepest -->
+  <g opacity="0.38">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1440 0" dur="26s" repeatCount="indefinite"/>
+    <use href="#waveA" fill="url(#waveBack)"/>
+    <use href="#waveA" x="1440" fill="url(#waveBack)"/>
+  </g>
+
+  <!-- Middle wave: medium speed, soft highlight on its crest -->
+  <g opacity="0.62">
+    <animateTransform attributeName="transform" type="translate" from="-720 0" to="-2160 0" dur="18s" repeatCount="indefinite"/>
+    <use href="#waveB" fill="url(#waveMid)"/>
+    <use href="#waveB" x="1440" fill="url(#waveMid)"/>
+    <use href="#waveB" x="2880" fill="url(#waveMid)"/>
+  </g>
+
+  <!-- Front wave: fastest, sharpest, with a light crest and soft 3D shadow -->
+  <g filter="url(#softShadow)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1440 0" dur="12s" repeatCount="indefinite"/>
+    <g>
+      <use href="#waveC" fill="url(#waveFront)"/>
+      <use href="#waveC" x="1440" fill="url(#waveFront)"/>
+      <path d="M0,256 C220,228 420,228 640,256 C860,284 1040,284 1240,256 C1340,242 1390,248 1440,256" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M1440,256 C1660,228 1860,228 2080,256 C2300,284 2480,284 2680,256 C2780,242 2830,248 2880,256" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Title, lifted above the water with a soft shadow for depth -->
+  <g filter="url(#textShadow)" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="720" y="128" font-size="66" font-weight="700" letter-spacing="1" fill="#ffffff">MD Ibrahim</text>
+    <text x="720" y="172" font-size="21" font-weight="600" letter-spacing="6" fill="#bae6fd">WEB DEVELOPER</text>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/wave-header.svg" width="100%" alt="MD Ibrahim — Web Developer" />
+  <img src="assets/wave-header.svg" width="100%" alt="MD Ibrahim Khalilullah— Web Developer" />
 
   <a href="https://github.com/Ibrahimdalxa">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I%27m+MD+Ibrahim;Web+Developer;JavaScript+%E2%80%A2+HTML+%E2%80%A2+CSS;Building+practical+web+tools" alt="Typing animation" />

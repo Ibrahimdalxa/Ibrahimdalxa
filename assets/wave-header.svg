@@ -86,7 +86,7 @@
 
   <!-- Title, lifted above the water with a soft shadow for depth -->
   <g filter="url(#textShadow)" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="720" y="128" font-size="66" font-weight="700" letter-spacing="1" fill="#ffffff">MD Ibrahim</text>
+    <text x="720" y="128" font-size="66" font-weight="700" letter-spacing="1" fill="#ffffff">MD Ibrahim Khalilullah</text>
     <text x="720" y="172" font-size="21" font-weight="600" letter-spacing="6" fill="#bae6fd">WEB DEVELOPER</text>
   </g>
 </svg>

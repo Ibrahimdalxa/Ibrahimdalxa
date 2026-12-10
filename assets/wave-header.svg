@@ -1,4 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="320" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="MD Ibrahim Khalilullah— Web Developer, animated ocean wave banner">
+<style>
+.pendulum{animation:pendulum-swing 8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 0%;will-change:transform}
+@keyframes pendulum-swing{0%{transform:translateX(-430px) rotate(-9deg)}50%{transform:translateX(0px) translateY(-5px) rotate(0deg)}100%{transform:translateX(430px) rotate(9deg)}}
+@media (prefers-reduced-motion:reduce){.pendulum{animation:none}}
+</style>
   <defs>
     <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#020617"/>
@@ -33,6 +38,14 @@
     <path id="waveA" d="M0,200 C180,168 360,168 540,200 C720,232 900,232 1080,200 C1260,168 1350,184 1440,200 L1440,320 L0,320 Z"/>
     <path id="waveB" d="M0,228 C200,196 380,196 580,228 C780,260 960,260 1160,228 C1300,204 1370,214 1440,228 L1440,320 L0,320 Z"/>
     <path id="waveC" d="M0,256 C220,228 420,228 640,256 C860,284 1040,284 1240,256 C1340,242 1390,248 1440,256 L1440,320 L0,320 Z"/>
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <filter id="frameShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
   </defs>
 
   <rect width="1440" height="320" fill="url(#ocean)"/>
@@ -82,6 +95,18 @@
       <path d="M0,256 C220,228 420,228 640,256 C860,284 1040,284 1240,256 C1340,242 1390,248 1440,256" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
       <path d="M1440,256 C1660,228 1860,228 2080,256 C2300,284 2480,284 2680,256 C2780,242 2830,248 2880,256" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
     </g>
+  </g>
+
+
+  <!-- Pendulum image frame: drifts left-right across the water, tilting like a pendulum -->
+  <g class="pendulum" filter="url(#frameShadow)">
+    <circle cx="720" cy="200" r="5" fill="#facc15" stroke="#ffffff" stroke-width="2"/>
+    <rect x="645" y="204" width="150" height="104" rx="12" fill="#0b1220" stroke="#ffffff" stroke-width="5"/>
+    <rect x="655" y="214" width="130" height="84" rx="8" fill="url(#frameGrad)" stroke="#facc15" stroke-width="2"/>
+    <polygon points="665,214 696,214 676,298 655,298" fill="#ffffff" opacity="0.16"/>
+    <circle cx="720" cy="246" r="21" fill="#e0f2fe" stroke="#ffffff" stroke-width="3"/>
+    <text x="720" y="253" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0c4a6e">MI</text>
+    <text x="720" y="286" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="2" fill="#e0f2fe">MD IBRAHIM</text>
   </g>
 
   <!-- Title, lifted above the water with a soft shadow for depth -->

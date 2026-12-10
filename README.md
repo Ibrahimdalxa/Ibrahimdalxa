@@ -1,5 +1,7 @@
 <div align="center">
 
+  <img src="assets/wave-footer-3d.svg" width="100%" alt="Animated 3D ocean waves" />
+
   <img src="assets/wave-header.svg" width="100%" alt="MD Ibrahim Khalilullah— Web Developer" />
 
   <a href="https://github.com/Ibrahimdalxa">

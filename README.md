@@ -49,12 +49,12 @@ I'm a web developer who enjoys building small, practical tools and web projects.
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ibrahimdalxa&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrahimdalxa&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Ibrahimdalxa&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ibrahimdalxa&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
   <img width="100%" src="https://streak-stats.demolab.com?user=Ibrahimdalxa&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ibrahimdalxa&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ibrahimdalxa&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
 
 </div>
 
